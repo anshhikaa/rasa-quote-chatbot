@@ -11,6 +11,7 @@ intents:
   - bot_challenge
   - not_satisfied
   - satisfied
+  - ask_quote
 
 responses:
   utter_greet:
@@ -101,7 +102,7 @@ responses:
     - text: "Yes, I'm an AI assistant built to share motivational and inspirational quotes with you."
     - text: "I'm a chatbot created to help brighten your day with meaningful quotes!"
 
-  utter_notsatisfied:
+  utter_not_satisfied:
     - text: "I understand. Let me try again with something different."
     - text: "No problem! Here's another one that might resonate better."
     - text: "Let me share a different quote for you."
@@ -110,6 +111,9 @@ responses:
     - text: "You're welcome! I'm glad you liked it. Feel free to ask for more anytime!"
     - text: "So happy to hear that! Come back whenever you need more inspiration!"
     - text: "Thank you! I'm here whenever you need a boost!"
+  
+  utter_quote:
+  - text: "Here is a motivational quote: Believe in yourself!"
 
 session_config:
   session_expiration_time: 60

@@ -209,3 +209,11 @@ nlu:
     - well done
     - awesome quote
     - you helped me
+  
+- intent: ask_quote
+  examples: |
+    - give me a motivation quote
+    - quote about love
+    - give me another motivational quote
+    - quote about success
+

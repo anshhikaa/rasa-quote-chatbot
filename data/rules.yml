@@ -1,29 +1,49 @@
 version: "3.1"
 
 rules:
-- rule: Say goodbye anytime the user says goodbye
-  steps:
-  - intent: goodbye
-  - action: utter_goodbye
 
-- rule: Say 'I am a bot' anytime the user challenges
-  steps:
-  - intent: bot_challenge
-  - action: utter_iamabot
-
-- rule: repeat the task when the user is not satisfied
-  steps:
-  - intent: not_satisfied
-  - action: utter_notsatisfied
-
-- rule: say thanks when the user is satisfied
-  steps:
-  - intent: satisfied
-  - action: utter_satisfied
-
-- rule: Greet user at start
-  conversation_start: true
+- rule: greet user
   steps:
   - intent: greet
   - action: utter_greet
   - action: utter_ask
+
+- rule: motivation quote
+  steps:
+  - intent: motivation
+  - action: utter_motivation
+  - action: utter_helpful
+
+- rule: love quote
+  steps:
+  - intent: love
+  - action: utter_love
+  - action: utter_helpful
+
+- rule: success quote
+  steps:
+  - intent: success
+  - action: utter_success
+  - action: utter_helpful
+
+- rule: inspiration quote
+  steps:
+  - intent: inspiration
+  - action: utter_inspiration
+  - action: utter_helpful
+
+- rule: funny quote
+  steps:
+  - intent: funny
+  - action: utter_funny
+  - action: utter_helpful
+
+- rule: goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
